@@ -1,7 +1,6 @@
 {
   "name": "@circle-fin/w3s-pw-react-native-sdk",
-  "version": "2.2.10",
-  "packageManager": "yarn@1.22.22",
+  "version": "2.2.12",
   "description": "React Native SDK for Circle Programmable Wallet",
   "main": "build/index.js",
   "source": "src/index.ts",
@@ -26,6 +25,7 @@
     "!android/.gradle/",
     "!**/*.class"
   ],
+  "packageManager": "yarn@4.19.0",
   "scripts": {
     "build": "expo-module build",
     "clean": "expo-module clean",
@@ -107,6 +107,7 @@
   },
   "resolutions": {
     "@xmldom/xmldom": "0.8.15",
+    "cross-spawn": "7.1.2",
     "form-data": "4.0.6",
     "glob@npm:^13.0.0": "npm:14.0.6",
     "js-yaml": "4.3.2",
